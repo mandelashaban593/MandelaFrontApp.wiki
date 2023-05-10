@@ -1,5 +1,5 @@
-Welcome to the MandelaFrontApp wiki!
-The MandelaFrontApp  has only one page   which displays all records from an api.
+# ## **Welcome to the MandelaFrontApp wiki!**
+## The MandelaFrontApp  has only one page   which displays all records from an api.
 
 The main file is called App.js file which has the following functions and variables explained.
 
@@ -84,4 +84,11 @@ postsPerPage={postsPerPage}
 
 
 The above function is used for displaying the records and the pagination details
+
+
+The project folder contains ### ScreenRecord folder that shows that the project is working well.
+
+The project folder also contains the ### Use Case folder that shows what the user is accessing the application for.
+
+The project folder also contains###  wireframe folder that shows the design of the system 
 
